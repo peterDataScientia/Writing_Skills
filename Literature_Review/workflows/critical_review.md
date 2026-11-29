@@ -1,0 +1,2 @@
+# Critical review of existing chapter
+Read the actual chapter and scope. Map each section to its scientific purpose; flag repeated background, unsupported claims, author-by-author summaries, incompatible evidence, missing counterevidence and inference errors. Separate substantive issues from editorial preferences. Verify cited sources where possible. Recommend specific revisions with reasons; preserve scope and do not silently rewrite evidence. Apply rubric and report access limitations.

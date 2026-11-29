@@ -1,0 +1,2 @@
+# Literature search
+Define scope, questions and synonyms; choose relevant databases; record search strings, dates, limits and selection rationale. Identify foundational and recent papers, follow references and forward citations, and search for contrary evidence. Retrieve primary studies where possible and deduplicate records. Verify metadata and mark access level. Do not claim exhaustive coverage unless justified. For systematic reviews document eligibility and selection in sufficient detail for reproducibility.

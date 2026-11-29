@@ -1,0 +1,2 @@
+# Common errors
+Repeated introduction; textbook-style description; serial author summaries; citation accumulation without synthesis; unsupported gap or novelty; treating different assays as directly comparable; conflating prediction with validation; causal overstatement; criticising studies for unrelated objectives; fabricated references; excessive subheadings; generic transitions; presenting planned results as completed. Correct each by linking relevant evidence to a clear scientific question and bounded conclusion.

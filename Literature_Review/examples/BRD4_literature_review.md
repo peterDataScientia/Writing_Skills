@@ -1,0 +1,3 @@
+# BRD4 example (illustrative analytical plan)
+Question: What evidence supports domain-selective BRD4 inhibitor discovery and reliable prediction of BD1/BD2 selectivity?
+Separate domain functions, isoform context, inhibitor evidence, assay comparability, chemical representation, validation and applicability domain. Distinguish BRD4-L/BRD4-S from BD1/BD2 and bromodomain-independent functions. Isolated-domain inhibition does not establish isoform selectivity or transcriptional outcomes. Compare matched biochemical endpoints separately from thermal shifts and cellular responses. Establish the gap after primary evidence and counterexample search. This is a plan, not a verified review.

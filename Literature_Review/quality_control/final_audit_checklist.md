@@ -1,0 +1,13 @@
+# Final audit
+- [ ] Advances beyond the introduction.
+- [ ] Every section contributes to scope.
+- [ ] Primary evidence is traceable and access disclosed.
+- [ ] Claims match source findings and conditions.
+- [ ] Studies are compared and synthesised.
+- [ ] Strengths, limitations and competing explanations considered.
+- [ ] Evidence levels and causal boundaries distinguished.
+- [ ] Research gap follows from evidence and counterexample search.
+- [ ] Novelty and planned outcomes not overstated.
+- [ ] Figures and tables add value and label hypotheses.
+- [ ] References and DOI metadata verified or outstanding items disclosed.
+- [ ] Coherent transitions and consistent terminology.

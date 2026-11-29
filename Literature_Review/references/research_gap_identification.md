@@ -1,0 +1,2 @@
+# Research gap identification
+Distinguish knowledge, mechanistic, empirical, methodological, validation, generalisability, translational and contradictory-evidence gaps. For each candidate gap identify established knowledge, unresolved question, supporting evidence, consequence, feasible study response and remaining boundaries. Search for counterexamples before asserting novelty. A new algorithm alone is insufficient. Use cautious wording when coverage is incomplete; absence of retrieved evidence is not proof that no study exists.

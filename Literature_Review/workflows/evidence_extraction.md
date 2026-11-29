@@ -1,0 +1,2 @@
+# Evidence extraction
+Read the relevant methods, results and limitations of each accessible study. Populate the evidence matrix with system, endpoint, conditions, quantitative findings, evidence level and source location. Distinguish reported facts from your interpretation. Mark missing or unavailable details explicitly. Group comparable findings in the concept matrix; do not impute missing measurements or harmonise incompatible assays without justification.

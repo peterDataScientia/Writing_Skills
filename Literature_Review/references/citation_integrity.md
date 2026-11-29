@@ -1,0 +1,2 @@
+# Citation integrity
+Verify author, title, year, venue and DOI against a trusted bibliographic record or publisher. Inspect source content for each material claim. Mark access as full text, excerpt, abstract or unavailable. Record source location (page, figure, table or section), exact endpoint and conditions. Never invent references, substitute secondary citation for inspected primary evidence without disclosure, or imply full-text reading when unavailable. Follow requested citation style and maintain traceable DOI links.

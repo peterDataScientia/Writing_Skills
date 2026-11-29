@@ -1,0 +1,2 @@
+# Critical synthesis
+Group studies by scientific question. Establish shared findings, compare designs and conditions, identify genuine disagreements and complementary results, evaluate alternative explanations, and state the strongest defensible conclusion. Do not pool incompatible endpoints or confuse association with causality. Discuss methodological strengths and limitations that materially affect interpretation. End with implications and unresolved questions rather than a list of authors.

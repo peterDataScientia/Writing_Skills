@@ -1,0 +1,2 @@
+# Review types
+Select the approach by purpose. A thesis chapter often needs a transparent critical narrative or integrative synthesis; a systematic review requires a prespecified question, eligibility, reproducible search, selection and appropriate appraisal; scoping reviews map evidence and concepts. Do not label a narrative review systematic without meeting its requirements. Record scope and selection limitations. Follow relevant reporting guidance when a formal review is actually undertaken.

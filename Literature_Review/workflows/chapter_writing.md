@@ -1,0 +1,2 @@
+# Chapter writing
+Review the introduction to avoid redundancy. Create a question-driven outline; assign evidence to each section and identify coverage gaps. Draft concept-centred paragraphs integrating primary studies, comparisons, methodological qualifications and synthesis. Maintain logical transitions and British English when requested. Use visuals only when they add explanatory value. Close with a bounded research gap; run the final audit and disclose outstanding verification.
