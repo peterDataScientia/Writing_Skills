@@ -1,0 +1,5 @@
+# Evidence and meaning integrity
+Before editing capture claim records: ID, exact source proposition, entities, comparison, condition/population, direction, number/unit, uncertainty/negation, citation and evidence type. Map original to revised claim IDs (split/merged/moved are allowed).
+Audit citations at proposition level: retain relevant markers with the statements they support. If sources are unavailable, mark source alignment structurally preserved but content unverified. Do not say a paper supports a claim without reading enough of it.
+Actions for unsupported claims: annotate and ask, retain with clear warning in audit, or qualify/remove only with user authorization or explicit change disclosure consistent with task. Avoid silently erasing a material argument. A hypothesis may be stated only as such.
+Critical failures include fabricated evidence or citations, altered values/units or polarity, changed population/endpoint, lost material caveat, causal or clinical inflation, and undisclosed material omission. Check final text against inventory; if any remain, fail the integrity gate regardless of style.

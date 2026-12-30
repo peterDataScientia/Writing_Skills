@@ -1,0 +1,8 @@
+# Proposed evaluation (not yet executed)
+1. Freeze skill version, prompts, model IDs, settings, budgets and independent test set drawn from consented or suitably licensed scientific material. Keep development cases separate. Stratify discipline, genre, length, defect type and coherent controls. Hide reference labels from model; never publish private manuscripts.
+2. Compare baseline (same task, no SWC instructions) against SWC-guided prompting with comparable output budgets. Randomize review order, blind reviewers to condition and use independent domain/linguistic reviewers when feasible. Pre-register outcomes, sample size rationale and analysis.
+3. Primary outcomes: paired change in applicable coherence dimensions and rate of critical integrity errors. Secondary: defect recall/precision against adjudicated labels, false-positive revisions on coherent controls, citation/numeric preservation, reviewer preference, token cost. Report N/A and uncertainty; avoid scoring source truth when evidence unavailable.
+4. Document reviewer training and disagreements; report inter-rater agreement (e.g. weighted kappa for ordinal dimensions) and adjudication. Use paired confidence intervals (cluster by source passage or matched family). Report effect sizes, not just p-values.
+5. Do not tune against held-out outcomes and call them independent. Release anonymized outputs and scoring, if rights permit, with model/version dates and limitations.
+
+The included 100 items are synthetic development checks; paired families are correlated and must stay together in any split. There are no measured model performance results yet.

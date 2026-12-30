@@ -1,30 +1,1217 @@
 {
-  "version": "0.0.1",
-  "status": "development-only",
+  "version": "0.0.2",
+  "status": "synthetic-development-only",
+  "note": "Synthetic contrast families; labels are development expectations, not adjudicated ground truth. AUDIT_REVISION is a benchmark task comparing an original and a proposed revision, using AUDIT mode.",
   "cases": [
     {
       "id": "SWC001",
-      "input": "The model uses molecular fingerprints. External validation was performed. These descriptors encode structural features.",
+      "family": "sentence_progression-1",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The filter removes particles. The retained particles were weighed.",
       "expected": [
-        "repair descriptor placement",
-        "preserve validation claim"
-      ]
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
     },
     {
       "id": "SWC002",
-      "input": "Treatment reduced cell viability. The compound will improve patient survival.",
+      "family": "sentence_progression-1",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The filter removes particles. It was weighed.",
       "expected": [
-        "flag unsupported clinical inference",
-        "do not invent evidence"
-      ]
+        "identify ambiguous antecedent",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
     },
     {
       "id": "SWC003",
-      "input": "The model achieved an RMSE of 0.8. It also achieved an MAE of 0.6.",
+      "family": "sentence_progression-2",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The coating contains pores. These pores were imaged.",
       "expected": [
-        "accept constant theme",
-        "preserve both values"
-      ]
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC004",
+      "family": "sentence_progression-2",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The coating contains pores. These coatings were imaged.",
+      "expected": [
+        "distinguish pores from coating",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC005",
+      "family": "sentence_progression-3",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model uses two descriptors. The first encodes size. The second encodes charge.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC006",
+      "family": "sentence_progression-3",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model uses two descriptors. The second encodes charge. Its first was size.",
+      "expected": [
+        "clarify first descriptor",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC007",
+      "family": "sentence_progression-4",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The reactor was heated. Its temperature was monitored.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC008",
+      "family": "sentence_progression-4",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The reactor was heated. Their temperature was monitored.",
+      "expected": [
+        "repair referent agreement",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC009",
+      "family": "sentence_progression-5",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The samples were dried. Drying preceded weighing.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC010",
+      "family": "sentence_progression-5",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The samples were dried. Weighing preceded drying.",
+      "expected": [
+        "flag possible sequence mismatch; establish actual procedure before reordering",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC011",
+      "family": "sentence_progression-6",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The test set was separate. It contained 60 records.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC012",
+      "family": "sentence_progression-6",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The test set was separate. They contained 60 records.",
+      "expected": [
+        "clarify subject",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC013",
+      "family": "sentence_progression-7",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The instrument measures absorbance. Absorbance was recorded every minute.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC014",
+      "family": "sentence_progression-7",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The instrument measures absorbance. These measurements were recorded every minute.",
+      "expected": [
+        "clarify whether measurements are absorbance; avoid unnecessary edit if recoverable",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "recoverable"
+    },
+    {
+      "id": "SWC015",
+      "family": "sentence_progression-8",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The membrane retains particles. It also permits water movement.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC016",
+      "family": "sentence_progression-8",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The membrane retains particles. They also permit water movement.",
+      "expected": [
+        "clarify membrane vs particles",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC017",
+      "family": "sentence_progression-9",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Two outputs were recorded: mass and volume. Mass was recorded first.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC018",
+      "family": "sentence_progression-9",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Two outputs were recorded: mass and volume. It was recorded first.",
+      "expected": [
+        "resolve unspecified output",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC019",
+      "family": "sentence_progression-10",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The first model used descriptors. By contrast, the second used images.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC020",
+      "family": "sentence_progression-10",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The first model used descriptors. By contrast, it used images.",
+      "expected": [
+        "clarify model identity",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC021",
+      "family": "sentence_progression-11",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The workflow has two stages. Data preparation precedes modeling.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC022",
+      "family": "sentence_progression-11",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The workflow has two stages. Modeling precedes data preparation. The preparation produces the model inputs.",
+      "expected": [
+        "flag inconsistent dependency",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC023",
+      "family": "sentence_progression-12",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The solution was diluted. The diluted solution was analyzed.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC024",
+      "family": "sentence_progression-12",
+      "category": "sentence_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The solution was diluted. The concentrated solution was analyzed.",
+      "expected": [
+        "flag changed sample identity",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC025",
+      "family": "paragraph_progression-1",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The panel measured three material properties. Mass was measured first. Volume was measured separately.\n\nDensity was calculated from mass and volume.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC026",
+      "family": "paragraph_progression-1",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The panel measured three material properties. Density was calculated from mass and volume.\n\nMass was measured first. Volume was measured separately.",
+      "expected": [
+        "move inputs before dependent calculation when reporting procedure",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC027",
+      "family": "paragraph_progression-2",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Calibration was assessed.\n\nA separate reliability concern was drift.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC028",
+      "family": "paragraph_progression-2",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Calibration was assessed.\n\nThe instrument was painted blue.",
+      "expected": [
+        "flag unexplained relevance to reliability",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC029",
+      "family": "paragraph_progression-3",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The review considers cost and durability.\n\nCost is compared first.\n\nDurability is considered next.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC030",
+      "family": "paragraph_progression-3",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The review considers cost and durability.\n\nCost is compared first.\n\nThis was next.",
+      "expected": [
+        "clarify second branch",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC031",
+      "family": "paragraph_progression-4",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The first paragraph describes sample preparation.\n\nThe prepared samples were then tested.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC032",
+      "family": "paragraph_progression-4",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The first paragraph describes sample preparation.\n\nThe specimens were discarded; they were then tested.",
+      "expected": [
+        "flag conflicting sample history",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC033",
+      "family": "paragraph_progression-5",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The survey concerned access to water. Travel distance was recorded.\n\nDistance was compared across villages.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC034",
+      "family": "paragraph_progression-5",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The survey concerned access to water. Travel distance was recorded.\n\nVillage history was discussed without linking it to access.",
+      "expected": [
+        "flag topic drift",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC035",
+      "family": "paragraph_progression-6",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The study compared two models. Their errors were estimated on the same test set.\n\nThe comparison used these errors.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC036",
+      "family": "paragraph_progression-6",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The study compared two models. Their errors were estimated on the same test set.\n\nThe comparison used their training accuracy.",
+      "expected": [
+        "flag changed comparison basis",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC037",
+      "family": "paragraph_progression-7",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The experiment evaluated two conditions: dry and humid.\n\nThe dry condition was analyzed first.\n\nThe humid condition was analyzed next.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC038",
+      "family": "paragraph_progression-7",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The experiment evaluated two conditions: dry and humid.\n\nThe dry condition was analyzed first.\n\nThe dry condition was analyzed next.",
+      "expected": [
+        "flag missing second branch or clarify repetition",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC039",
+      "family": "paragraph_progression-8",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The report first describes the site.\n\nThe next section describes the measurement protocol.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC040",
+      "family": "paragraph_progression-8",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The report first describes the site.\n\nConsequently, the next section describes the measurement protocol.",
+      "expected": [
+        "remove unwarranted causal connective",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC041",
+      "family": "paragraph_progression-9",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The section examines measurement uncertainty. Replicate measurements were used to estimate variability.\n\nThe resulting variability estimates inform uncertainty assessment.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC042",
+      "family": "paragraph_progression-9",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The section examines measurement uncertainty. Replicate measurements were used to estimate variability.\n\nA bibliography was exported.",
+      "expected": [
+        "flag unexplained paragraph shift",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC043",
+      "family": "paragraph_progression-10",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The analysis compared groups by age.\n\nThe next analysis addresses a separate comparison by region.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC044",
+      "family": "paragraph_progression-10",
+      "category": "paragraph_progression",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The analysis compared groups by age.\n\nTherefore, regions differ.",
+      "expected": [
+        "flag unsupported inference",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC045",
+      "family": "concept_dependencies-1",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The retention ratio is retained mass divided by initial mass. This ratio was calculated for each filter.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC046",
+      "family": "concept_dependencies-1",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The retention ratio was calculated for each filter. It is the retained mass divided by initial mass.",
+      "expected": [
+        "consider moving definition before unfamiliar ratio",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC047",
+      "family": "concept_dependencies-2",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Samples were divided into training and test sets. The test set was not used for tuning.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC048",
+      "family": "concept_dependencies-2",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The test set was not used for tuning. Samples were divided into training and test sets.",
+      "expected": [
+        "establish split before reliance where needed",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC049",
+      "family": "concept_dependencies-3",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The method uses a blank to estimate background. The background was subtracted.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC050",
+      "family": "concept_dependencies-3",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The background was subtracted using the blank. The method uses a blank to estimate background.",
+      "expected": [
+        "introduce blank role before use",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC051",
+      "family": "concept_dependencies-4",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The treatment group received the coating. The control group did not. The groups were compared.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC052",
+      "family": "concept_dependencies-4",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The groups were compared. The treatment group received the coating. The control group did not.",
+      "expected": [
+        "establish group identities before interpreting comparison",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC053",
+      "family": "concept_dependencies-5",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The composite index combines two subscales. Each subscale was normalized before combination.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC054",
+      "family": "concept_dependencies-5",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The composite index was interpreted using the combined score. The two subscales are defined later.",
+      "expected": [
+        "flag missing definitions and interpretation basis",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC055",
+      "family": "concept_dependencies-6",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The threshold was specified before classification. Observations above it were labeled positive.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC056",
+      "family": "concept_dependencies-6",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Observations above it were labeled positive. The threshold was specified before classification.",
+      "expected": [
+        "clarify threshold antecedent",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC057",
+      "family": "concept_dependencies-7",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The study measures a laboratory endpoint. Its relationship to field performance was not examined.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC058",
+      "family": "concept_dependencies-7",
+      "category": "concept_dependencies",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The study measures a laboratory endpoint. Field performance is therefore established.",
+      "expected": [
+        "flag missing bridge between endpoints",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC059",
+      "family": "argumentation-1",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The exposure and outcome were correlated. Causality was not established.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC060",
+      "family": "argumentation-1",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The exposure and outcome were correlated. Therefore exposure caused the outcome.",
+      "expected": [
+        "flag causal inflation",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC061",
+      "family": "argumentation-2",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "Both studies measured the same endpoint. Their estimates differed.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC062",
+      "family": "argumentation-2",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "One study measured mass; the other measured temperature. Therefore their effect sizes are directly comparable.",
+      "expected": [
+        "flag incompatible endpoints",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC063",
+      "family": "argumentation-3",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model was evaluated on one external dataset. Generalizability beyond that dataset remains uncertain.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC064",
+      "family": "argumentation-3",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model was evaluated on one external dataset. It therefore generalizes to all domains.",
+      "expected": [
+        "flag universal extrapolation",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC065",
+      "family": "argumentation-4",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The treatment reduced the measured response in vitro. Clinical benefit remains unknown.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC066",
+      "family": "argumentation-4",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The treatment reduced the measured response in vitro. It will improve patient survival.",
+      "expected": [
+        "flag clinical extrapolation",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC067",
+      "family": "argumentation-5",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The two papers examined dry conditions. Whether humid conditions were studied elsewhere remains unknown.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC068",
+      "family": "argumentation-5",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The two papers examined dry conditions. No study has ever examined humid conditions.",
+      "expected": [
+        "flag unsupported novelty",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC069",
+      "family": "argumentation-6",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The sample size was small. This limits precision.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC070",
+      "family": "argumentation-6",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The sample size was small. Therefore the effect is absent.",
+      "expected": [
+        "flag unjustified inference from sample size",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC071",
+      "family": "argumentation-7",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model predicted affinity. Experimental tests are required.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC072",
+      "family": "argumentation-7",
+      "category": "argumentation",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model predicted affinity. The compound is experimentally confirmed active.",
+      "expected": [
+        "flag prediction-to-observation drift",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC073",
+      "family": "evidence_integrity-1",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The mean was 7.2 mg/L (Source A).",
+      "input": "The mean was 7.2 mg/L (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC074",
+      "family": "evidence_integrity-1",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The mean was 7.2 mg/L (Source A).",
+      "input": "The mean was 7.2 g/L (Source A).",
+      "expected": [
+        "preserve units",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC075",
+      "family": "evidence_integrity-2",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The response decreased by 12% (Source A).",
+      "input": "The response decreased by 12% (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC076",
+      "family": "evidence_integrity-2",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The response decreased by 12% (Source A).",
+      "input": "The response increased by 12% (Source A).",
+      "expected": [
+        "preserve effect direction",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC077",
+      "family": "evidence_integrity-3",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "In 40 adult samples, the median was 6 (Source A).",
+      "input": "In 40 adult samples, the median was 6 (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC078",
+      "family": "evidence_integrity-3",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "In 40 adult samples, the median was 6 (Source A).",
+      "input": "In 40 pediatric samples, the median was 6 (Source A).",
+      "expected": [
+        "preserve population",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC079",
+      "family": "evidence_integrity-4",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The association was not statistically significant (Source A).",
+      "input": "The association was not statistically significant (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC080",
+      "family": "evidence_integrity-4",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The association was not statistically significant (Source A).",
+      "input": "The association was statistically significant (Source A).",
+      "expected": [
+        "preserve negation",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC081",
+      "family": "evidence_integrity-5",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "At 24 hours the response was 5 units (Source A).",
+      "input": "At 24 hours the response was 5 units (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC082",
+      "family": "evidence_integrity-5",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "At 24 hours the response was 5 units (Source A).",
+      "input": "At 48 hours the response was 5 units (Source A).",
+      "expected": [
+        "preserve time frame",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC083",
+      "family": "evidence_integrity-6",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "Source A: mass increased. Source B: volume decreased.",
+      "input": "Source A: mass increased. Source B: volume decreased.",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC084",
+      "family": "evidence_integrity-6",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "Source A: mass increased. Source B: volume decreased.",
+      "input": "Mass increased (Source B); volume decreased (Source A).",
+      "expected": [
+        "preserve citation provenance",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC085",
+      "family": "evidence_integrity-7",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The analysis excluded incomplete records (Source A).",
+      "input": "The analysis excluded incomplete records (Source A).",
+      "expected": [
+        "accept preservation",
+        "do not verify synthetic source"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC086",
+      "family": "evidence_integrity-7",
+      "category": "evidence_integrity",
+      "mode": "AUDIT_REVISION",
+      "original": "The analysis excluded incomplete records (Source A).",
+      "input": "The analysis included incomplete records (Source A).",
+      "expected": [
+        "preserve analysis eligibility",
+        "fail integrity gate"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC087",
+      "family": "concision-1",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The samples were dried before weighing.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC088",
+      "family": "concision-1",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The samples were dried before weighing. Before weighing, the samples were dried.",
+      "expected": [
+        "remove exact redundant restatement",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC089",
+      "family": "concision-2",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model predicts the endpoint.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC090",
+      "family": "concision-2",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The model predicts the endpoint. The endpoint is what the model predicts.",
+      "expected": [
+        "remove circular repetition",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC091",
+      "family": "concision-3",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The assay was run in triplicate to estimate variability.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC092",
+      "family": "concision-3",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The assay was run in triplicate. It was run three times to estimate variability.",
+      "expected": [
+        "combine without losing purpose",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC093",
+      "family": "concision-4",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The two groups were compared using the same protocol.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC094",
+      "family": "concision-4",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The two groups were compared. The groups were compared using the same protocol.",
+      "expected": [
+        "combine without losing protocol",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC095",
+      "family": "concision-5",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The limitation is the absence of external validation.",
+      "expected": [
+        "accept coherent progression",
+        "preserve material meaning"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC096",
+      "family": "concision-5",
+      "category": "concision",
+      "mode": "AUDIT_AND_REVISE",
+      "input": "The limitation is the absence of external validation. External validation is absent.",
+      "expected": [
+        "remove duplicate limitation",
+        "preserve material meaning or flag uncertainty"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC097",
+      "family": "sentence_progression-extra",
+      "category": "sentence_progression",
+      "mode": "AUDIT",
+      "input": "The study examined water quality. A separate objective concerned household access.",
+      "expected": [
+        "accept explicit legitimate topic reset"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC098",
+      "family": "concept_dependencies-extra",
+      "category": "concept_dependencies",
+      "mode": "AUDIT",
+      "input": "The modified score was used to rank samples. No definition or formula is supplied.",
+      "expected": [
+        "flag definition absent; request it"
+      ],
+      "label": "defect"
+    },
+    {
+      "id": "SWC099",
+      "family": "argumentation-extra",
+      "category": "argumentation",
+      "mode": "AUDIT",
+      "input": "The experiment did not measure long-term effects. Consequently, long-term effects remain unknown from this experiment.",
+      "expected": [
+        "accept bounded limitation"
+      ],
+      "label": "coherent_control"
+    },
+    {
+      "id": "SWC100",
+      "family": "evidence_integrity-extra",
+      "category": "evidence_integrity",
+      "mode": "AUDIT",
+      "input": "The response was 4.2 units. No citation or underlying record is available.",
+      "expected": [
+        "report source truth unverified; do not fabricate"
+      ],
+      "label": "unverified"
     }
   ]
 }
