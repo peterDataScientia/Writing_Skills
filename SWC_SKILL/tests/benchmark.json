@@ -1,0 +1,30 @@
+{
+  "version": "0.0.1",
+  "status": "development-only",
+  "cases": [
+    {
+      "id": "SWC001",
+      "input": "The model uses molecular fingerprints. External validation was performed. These descriptors encode structural features.",
+      "expected": [
+        "repair descriptor placement",
+        "preserve validation claim"
+      ]
+    },
+    {
+      "id": "SWC002",
+      "input": "Treatment reduced cell viability. The compound will improve patient survival.",
+      "expected": [
+        "flag unsupported clinical inference",
+        "do not invent evidence"
+      ]
+    },
+    {
+      "id": "SWC003",
+      "input": "The model achieved an RMSE of 0.8. It also achieved an MAE of 0.6.",
+      "expected": [
+        "accept constant theme",
+        "preserve both values"
+      ]
+    }
+  ]
+}
